@@ -8,7 +8,7 @@ I assumed that the catalog item is using the Flow instead of Workflow. May works
 
 For the scripts to work correctly, some modifications must be made in the Flow of each catalog item.
 
-For each catalog item with SCTASK (asynchronous or synchronous), the flow has to be analyzed following each one of the premises below:
+For each catalog item with SCTASK, the flow has to be analyzed following each one of the premises below:
 
  - An action of the kind 'Update Record' should be added at the end of ALL STASK(s). It's can be replaced by adding the stage 'Completed' on the flow instead;
  - If the SCTASK doesn't have the checkbox 'wait' checked, it's needed to add a 'Wait for Condition' action.
