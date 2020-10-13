@@ -44,3 +44,10 @@ For each catalog item with SCTASK, the flow has to be analyzed following each on
 
 ### FLOW example with 3 tasks with the action number 2 (Create catalog task) with the 'WAIT' checkbox unchecked
 [[https://github.com/almeidaerica/SNOW/blob/master/Business Rules/Sync states in records - Catalog Item/Images/image_example_flow_2.png|alt=example flow 2]]
+
+&nbsp;
+&nbsp;
+&nbsp;
+
+### FLOW example SCTASK action with the 'WAIT' checkbox checked
+[[https://github.com/almeidaerica/SNOW/blob/master/Business Rules/Sync states in records - Catalog Item/Images/image_sctask_example_flow.png|alt= SCTASK Action example]]
