@@ -26,11 +26,17 @@ For each catalog item with SCTASK, the flow has to be analyzed following each on
    - Table: sc_task
    - Conditions: Active is false
 
-
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
 
 ### FLOW example with 4 tasks with the 'WAIT' checkbox checked
 [[https://github.com/almeidaerica/SNOW/blob/master/Business Rules/Sync states in records - Catalog Item/Images/image_example_flow_1.png|alt=example flow 1]]
 
+&nbsp;
 &nbsp;
 &nbsp;
 
