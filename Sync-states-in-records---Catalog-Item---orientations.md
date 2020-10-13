@@ -29,6 +29,6 @@ For each catalog item with SCTASK, the flow has to be analyzed following each on
 
 
 ## FLOW example with 4 asynchronous tasks
-[[https://github.com/almeidaerica/SNOW/blob/main/Images/image_example_flow_1.png|alt=example flow 1]]
+[[https://github.com/almeidaerica/SNOW/blob/master/Business Rules/Sync states in records - Catalog Item/Images/image_example_flow_1.png|alt=example flow 1]]
 
 
