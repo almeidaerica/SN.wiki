@@ -51,3 +51,17 @@ For each catalog item with SCTASK, the flow has to be analyzed following each on
 
 ### FLOW example SCTASK action with the 'WAIT' checkbox checked
 [[https://github.com/almeidaerica/SNOW/blob/master/Business Rules/Sync states in records - Catalog Item/Images/image_sctask_example_flow.png|alt= SCTASK Action example]]
+
+&nbsp;
+&nbsp;
+&nbsp;
+
+### FLOW example Update Record action
+[[https://github.com/almeidaerica/SNOW/blob/master/Business Rules/Sync states in records - Catalog Item/Images/image_updated_record_action_example_flow.png|alt= Update Record Action example]]
+
+&nbsp;
+&nbsp;
+&nbsp;
+
+### FLOW example Wait For Condition action
+[[https://github.com/almeidaerica/SNOW/blob/master/Business Rules/Sync states in records - Catalog Item/Images/image_wait_for_condition_action_example_flow.png|alt= Wait For Condition Action example]]
