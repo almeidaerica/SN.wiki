@@ -27,6 +27,8 @@ For each catalog item with SCTASK, the flow has to be analyzed following each on
    - Conditions: Active is false
 
 
+
 ## FLOW example with 4 asynchronous tasks
+[[https://github.com/almeidaerica/SNOW/blob/master/images/image_example_flow_1.png|alt=example flow 1]]
 
 
